@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>灵墟崖 · 雪域幻想美术设定集</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="lotus" viewBox="0 0 64 56"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M32 4Q12 27 32 44Q52 27 32 4ZM32 44Q13 43 10 15Q19 19 24 25M32 44Q51 43 54 15Q45 19 40 25M32 44Q11 47 2 28L15 32M32 44Q53 47 62 28L49 32M16 50Q32 42 48 50M32 16V39"/></g><path fill="currentColor" d="M32 46l4 5-4 5-4-5Z"/></symbol>
+<symbol id="full" viewBox="0 0 24 24"><path d="M3 9V3H9M15 3H21V9M21 15V21H15M9 21H3V15" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+</defs></svg>
+<header><button id="brand" onclick="go(0)"></button><nav></nav><button id="fs" aria-label="全屏切换" title="全屏"><svg><use href="#full"/></svg></button><button id="menu" aria-label="目录" onclick="document.querySelector('nav').classList.toggle('open')">☰</button></header>
+<main>
+<section class="home"><div class="keyart"></div><button class="whole" onclick="show(figure(D.cover,D.title))">完整画卷 ⤢</button><div class="invitation"><p id="motto"></p><div><button class="gilt" onclick="go(1)">展开舆图</button><button class="outline" onclick="filmDialog(0)"><span>◇</span> 影像分镜</button></div></div><div class="by"></div><button class="scroll" onclick="go(1)" aria-label="向下翻页">﹀</button></section>
+<section class="atlas"><div class="top"></div><div id="map"></div><div id="places" class="tabs"></div></section>
+<section class="cast"><div class="top"></div><div class="castart"></div><div class="caption"></div><div class="tabs" id="roles"></div></section>
+<section class="cinema"><div class="top"></div><div class="screen"><div id="player"></div><div id="clips"></div></div></section>
+<section class="journal"><div class="top"></div><div id="groups" class="tabs"></div><div id="entries"></div><footer></footer></section>
+</main><aside></aside>
+<dialog><button id="close" aria-label="关闭">×</button><div id="content"></div></dialog>
+<script src="data.js"></script><script src="script.js"></script></body></html>
